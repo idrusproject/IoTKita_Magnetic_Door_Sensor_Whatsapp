@@ -1,0 +1,1 @@
+# IoTKita_Magnetic_Door_Sensor_Whatsapp
